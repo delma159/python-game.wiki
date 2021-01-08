@@ -12,7 +12,7 @@ commande. Ce jeu est un petit labyrinthe représenté par une grille d’une tai
 obstacles représentés par un caractère spéciale choisis, qui seront ajoutés dans la grille de manière
 aléatoire, le caractère aura pour but en se déplaçant d’atteindre la case finale pour valider le niveau.
 ## Intervenants
-### Client:
+### Client :
 * Nom : Jospeh Joestar
 * Téléphone : 0466 66 66 66
 * Mail : j.joestar@jojo.jp
@@ -34,8 +34,7 @@ sera visible en console.
 Cette interface sera visible en console, il y aura également une interface graphique assez simple de
 type « rétro ».
 
-## Interface
-### Interface : l’affichage en console 
+![image](https://user-images.githubusercontent.com/59198120/104031120-a21e3900-51cc-11eb-8701-8dc6043ccf35.png)
 
 ## Planification et Organisation
 Le projet doit être rendu et fonctionnel pour la fin du mois de décembre 2020.
