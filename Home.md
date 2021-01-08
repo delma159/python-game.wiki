@@ -10,7 +10,8 @@ Le Minimum Viable Product (MVP) de ce projet sera un mini-jeu jouable en console
 * Devashish Basnet
 * Salhi Adel
 
-Conclusion:
+## **Conclusion :**
+
 
 Devashish BASNET
 
