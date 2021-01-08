@@ -42,13 +42,13 @@ Des démos et réunions seront planifiés chaque mercredi matin vers 9h30. Ces r
 montrer l’état d’avancement du projet et de discuter les éventuels problèmes. Ces réunions
 s’effectueront durant tout le projet.
 ### Planification
-Plan technique du projet (26 octobre 2020 – 30 octobre 2020)
+1. Plan technique du projet (26 octobre 2020 – 30 octobre 2020)
 * Création du cahier des charges
 * Création du MVP
 * Création du diagramme UML
-Codage (2 novembre 2020 – 6 Novembre 2020)
+2. Codage (2 novembre 2020 – 6 Novembre 2020)
 * Codage de l’ensemble du projet en Python
-Test (9 novembre 2020 – 13 novembre 2020)
+3. Test (9 novembre 2020 – 13 novembre 2020)
 * Vérification des fonctionnalités du programme
 * Vérification de l’ergonomie du programme
 Démo Finale du Programme (date inconnue )
