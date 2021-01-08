@@ -7,5 +7,5 @@ Le Minimum Viable Product (MVP) de ce projet sera un mini-jeu jouable en console
 ![représentation du résultat attendu](https://cdn.discordapp.com/attachments/564266351758409764/797031423507824640/unknown.png)
 
 ## **Membre du groupe :**
-
-## **Conclusion :**
+* Devashish Basnet
+* Salhi Adel
