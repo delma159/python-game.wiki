@@ -19,6 +19,9 @@ aléatoire, le caractère aura pour but en se déplaçant d’atteindre la case 
 * Ville : Bruxelles
 ### Développeurs
 *  Nom : Devashish Basnet, Adel Salhi
+* Téléphone : 0483 12 10 66
+* Mail : python@hotmail.com
+* Ville : Waterloo
 ## Cible - Utilisateurs
 Les cibles de ce jeu sont les joueurs de jeux vidéo. Mais aussi tout types de personnes voulant
 simplement passer du temps. En effet les jeux présents sont des jeux rapides et simple qui permettent
@@ -30,10 +33,10 @@ Un tableau récapitulatif sera mis en place dans le but de légender les caract�
 sera visible en console.
 Cette interface sera visible en console, il y aura également une interface graphique assez simple de
 type « rétro ».
-4 | P a g e
-Interface
-## Interface : l’affichage en console 
-5 | P a g e
+
+## Interface
+### Interface : l’affichage en console 
+
 ## Planification et Organisation
 Le projet doit être rendu et fonctionnel pour la fin du mois de décembre 2020.
 Des démos et réunions seront planifiés chaque mercredi matin vers 9h30. Ces réunions serviront à
