@@ -5,3 +5,7 @@ Le Minimum Viable Product (MVP) de ce projet sera un mini-jeu jouable en console
  Le but sera de trouver le point de réussite du labyrinthe représenté lui aussi par un caractère spécial (différents de celui des obstacles et de celui du personnage principale) qui sera également ajouté à la grille de manière aléatoire tout en évitant les « cases » contenant un obstacle.
  
 ![représentation du résultat attendu](https://cdn.discordapp.com/attachments/564266351758409764/797031423507824640/unknown.png)
+
+## **Membre du groupe**
+
+## **Conclusion**
