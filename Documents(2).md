@@ -12,7 +12,9 @@ commande. Ce jeu est un petit labyrinthe représenté par une grille d’une tai
 obstacles représentés par un caractère spéciale choisis, qui seront ajoutés dans la grille de manière
 aléatoire, le caractère aura pour but en se déplaçant d’atteindre la case finale pour valider le niveau.
 ## Intervenants
-////////////////////////
+### Client:
+Jospeh Joestar
+### Développeurs
 ## Cible - Utilisateurs
 Les cibles de ce jeu sont les joueurs de jeux vidéo. Mais aussi tout types de personnes voulant
 simplement passer du temps. En effet les jeux présents sont des jeux rapides et simple qui permettent
