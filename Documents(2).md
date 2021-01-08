@@ -54,7 +54,7 @@ s’effectueront durant tout le projet.
 Démo Finale du Programme (date inconnue )
  Présentation du programme et défense du projet.
  Éventuels changements de dernières minutes sur demande du client.
-Contraintes
+## Contraintes
 - Sur demande du client, le langage de programmation sera le Python 3.8.
 - Le programme devra fonctionner sans erreurs, les commandes de l’utilisateurs seront à
 rentrer sous forme d’input en console.
