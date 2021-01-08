@@ -43,17 +43,17 @@ montrer l’état d’avancement du projet et de discuter les éventuels problè
 s’effectueront durant tout le projet.
 ### Planification
 Plan technique du projet (26 octobre 2020 – 30 octobre 2020)
- Création du cahier des charges
- Création du MVP
- Création du diagramme UML
+* Création du cahier des charges
+* Création du MVP
+* Création du diagramme UML
 Codage (2 novembre 2020 – 6 Novembre 2020)
- Codage de l’ensemble du projet en Python
+* Codage de l’ensemble du projet en Python
 Test (9 novembre 2020 – 13 novembre 2020)
- Vérification des fonctionnalités du programme
- Vérification de l’ergonomie du programme
+* Vérification des fonctionnalités du programme
+* Vérification de l’ergonomie du programme
 Démo Finale du Programme (date inconnue )
- Présentation du programme et défense du projet.
- Éventuels changements de dernières minutes sur demande du client.
+ Présentation du programme et défense du projet.
+ Éventuels changements de dernières minutes sur demande du client.
 Contraintes
 - Sur demande du client, le langage de programmation sera le Python 3.8.
 - Le programme devra fonctionner sans erreurs, les commandes de l’utilisateurs seront à
@@ -69,7 +69,6 @@ un input.
 - Un point de fin de niveau immobile qui sera représenté par la princesse.
 - Des bonus placés sur des positions aléatoires au chargement de la map qui ajoute 1 à 5
 points au score. (En fonction du nombre de case totale)
-6 | P a g e
 - Des malus placés sur des positions aléatoires au chargement de la map qui retire 1 à 5 points
 au score. (En fonction du nombre de case totale)
 - Enregistrement de pseudo dans une base de données à la fin de la partie.
