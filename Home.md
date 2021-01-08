@@ -9,3 +9,17 @@ Le Minimum Viable Product (MVP) de ce projet sera un mini-jeu jouable en console
 ## **Membre du groupe :**
 * Devashish Basnet
 * Salhi Adel
+
+Conclusion:
+
+Devashish BASNET
+
+Ce projet a été un vrai challenge, du début à la fin,
+j'ai rencontré beaucoup de difficultés, j'ai su faire face grâce à des explications sur internet , de la documentation
+ou encore explication de mes profeseurs.
+
+ce qui a été le plus dure pour moi s'était de créer des bons models de class, qui permettront
+d’être utilisé en console ainsi que pour l'interface graphique et le tout en orienté object.
+
+se que je devrai améliorer pour la prochaine fois, le fait d'jouter les gestions d'erreurs depuis le début du code et non l'ajouter à la fin,
+l'ajouter petit à petit me permettra directement d'intercepter les erreurs du code, me faire gagner du temps et ne plus buger sur mon code.
