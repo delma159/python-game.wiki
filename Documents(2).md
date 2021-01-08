@@ -13,8 +13,12 @@ obstacles représentés par un caractère spéciale choisis, qui seront ajoutés
 aléatoire, le caractère aura pour but en se déplaçant d’atteindre la case finale pour valider le niveau.
 ## Intervenants
 ### Client:
-Jospeh Joestar
+* Nom : Jospeh Joestar
+* Téléphone : 0466 66 66 66
+* Mail : j.joestar@jojo.jp
+* Ville : Bruxelles
 ### Développeurs
+*  Nom : Devashish Basnet, Adel Salhi
 ## Cible - Utilisateurs
 Les cibles de ce jeu sont les joueurs de jeux vidéo. Mais aussi tout types de personnes voulant
 simplement passer du temps. En effet les jeux présents sont des jeux rapides et simple qui permettent
