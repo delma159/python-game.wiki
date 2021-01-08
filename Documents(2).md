@@ -43,14 +43,14 @@ montrer l’état d’avancement du projet et de discuter les éventuels problè
 s’effectueront durant tout le projet.
 ### Planification
 1. Plan technique du projet (26 octobre 2020 – 30 octobre 2020)
- * Création du cahier des charges
- * Création du MVP
- * Création du diagramme UML
+   * Création du cahier des charges
+   * Création du MVP
+   * Création du diagramme UML
 2. Codage (2 novembre 2020 – 6 Novembre 2020)
- * Codage de l’ensemble du projet en Python
+   * Codage de l’ensemble du projet en Python
 3. Test (9 novembre 2020 – 13 novembre 2020)
- * Vérification des fonctionnalités du programme
- * Vérification de l’ergonomie du programme
+   * Vérification des fonctionnalités du programme
+   * Vérification de l’ergonomie du programme
 Démo Finale du Programme (date inconnue )
  Présentation du programme et défense du projet.
  Éventuels changements de dernières minutes sur demande du client.
